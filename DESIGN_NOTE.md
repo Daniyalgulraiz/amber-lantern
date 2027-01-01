@@ -1,9 +1,9 @@
-# Note: Menu layout
+# Note: Responsive design
 
-The menu has 15 fictional dishes in five categories: BBQ, Desi Handi, Rice, Desserts and Drinks.
+| Screen width | Layout |
 
-I used CSS Grid for the cards: three equal columns on desktop, two on tablets and one on phones. Grid keeps columns even, so a new card takes the next place without any layout change.
+| Above 768px | Three-column menu, name left and links right |
+| 768px and below (tablet) | Two-column menu, name and links stacked and centred, smaller headings and spacing |
+| 480px and below (mobile) | One-column menu, smaller text and spacing, full-width hero button |
 
-Each card is a Flexbox column. The description has `flex: 1`, so it takes the free space and pushes the price to the bottom. Prices therefore line up across a row even when descriptions differ in length.
-
-The header also uses Flexbox, with the logo on the left and links on the right. Filter buttons (All and the five categories) use a small piece of JavaScript to show only the chosen dishes. No card has a fixed height, and no margins are used to force alignment.
+Navigation links, filter buttons and the hero button are at least 44px tall. I tested 360, 480, 481, 600, 768, 769, 900, 1024 and 1366px widths for horizontal scrolling.
