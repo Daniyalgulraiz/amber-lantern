@@ -1,191 +1,291 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Amber Lantern | Restaurant &amp; Dining</title>
-    <meta name="description" content="Amber Lantern, a fictional family restaurant. Desi food, BBQ, desserts and drinks.">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Amber Lantern | Restaurant &amp; Dining</title>
+  <meta name="description" content="Amber Lantern, a fictional family restaurant. Desi food, BBQ, desserts and drinks."/>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-<body>
+<body id="top">
 
-    <header>
-      <p>Amber Lantern</p>
-        <nav aria-label="Main">
-          <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#menu">Menu</a></li>
-            <li><a href="#hours">Opening Hours</a></li>
-          </ul>
-        </nav>
-    </header>
+  <header>
+    <p>Amber Lantern</p>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#hours">Opening Hours</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <main>
-        <section id="hero">
-            <h1>Food worth gathering around</h1>
-            <p>Slow-cooked desi dishes and charcoal BBQ, served fresh every day.</p>
-            <a href="#menu">Explore the menu</a>
-        </section>
+  <main>
+    <section id="hero">
+      <h1>Food worth gathering around</h1>
+      <p>Slow-cooked desi dishes and charcoal BBQ, served fresh every day.</p>
+      <a href="#menu">Explore the menu</a>
+    </section>
 
-        <section id="about">
-            <article>
-                <p class="eyebrow">About Amber Lantern</p>
-                <h2>Made with care, Served with warmth</h2>
-                <p>At Amber Lantern, we believe good food is about more than just a meal — it's about bringing people together. We're a family restaurant where every dish is prepared with care, using freshly ground spices, perfectly grilled meats over charcoal, and freshly baked bread straight from our traditional tandoor. No shortcuts, no rush — just honest food, rich flavours, and a warm welcome every time you visit.</p>
-            </article>
+    <section id="about">
+      <article>
+        <p class="eyebrow">About Amber Lantern</p>
+        <h2>Made with care, served with warmth</h2>
+        <p>
+            At Amber Lantern, we believe good food is about more than just a meal — it's about
+            bringing people together. We're a family restaurant where every dish is prepared with
+            care, using freshly ground spices, perfectly grilled meats over charcoal, and freshly
+            baked bread straight from our traditional tandoor. No shortcuts, no rush — just honest
+            food, rich flavours, and a warm welcome every time you visit.
+          </p>
+      </article>
 
-            <ul>
-              <li>
-                <h3>Fresh every day</h3>
-                <p>Ingredients are prepared each morning for that day’s cooking.</p>
-              </li>
+      <ul>
+        <li>
+          <h3>Fresh every day</h3>
+          <p>
+            Ingredients are prepared each morning for that day's cooking.
+          </p>
+        </li>
 
-              <li>
-                <h3>Charcoal and clay</h3>
-                <p>Traditional grills and clay pots give our dishes their deep flavour.</p>
-              </li>
+        <li>
+          <h3>Charcoal and clay</h3>
+          <p>
+            Traditional grills and clay pots give our dishes their deep flavour.
+          </p>
+        </li>
 
-              <li>
-                <h3>Made for families</h3>
-                <p>A calm, friendly place where everyone can sit and share a meal.</p>
-              </li>
-            </ul>
-        </section>
+        <li>
+          <h3>Made for families</h3>
+          <p>
+            A calm, friendly place where everyone can sit and share a meal.
+          </p>
+        </li>
+      </ul>
+    </section>
 
-        <section id="menu">
-            <h2>Our Menu</h2>
-            <p class="filters" role="group" aria-label="Filter menu">
-                <button type="button" data-filter="all" aria-pressed="true">All</button>
-                <button type="button" data-filter="bbq" aria-pressed="false">BBQ</button>
-                <button type="button" data-filter="desi" aria-pressed="false">Desi</button>
-                <button type="button" data-filter="rice" aria-pressed="false">Rice</button>
-                <button type="button" data-filter="desserts" aria-pressed="false">Desserts</button>
-                <button type="button" data-filter="drinks" aria-pressed="false">Drinks</button>
-            </p>
+    <section id="menu">
+      <h2>Our Menu</h2>
+      <fieldset class="filters">
+        <legend>Filter the menu</legend>
+        <label>
+          <input type="radio" name="filter" id="f-all" checked />
+          All
+        </label>
 
-            <ul class="cards">
-                <li class="card" data-category="bbq">
-                  <h3>Amber Chicken Tikka</h3>
-                  <p>Charcoal grilled with our house spice mix.</p>
-                  <p class="price">Rs 480</p>
-                </li>
+        <label>
+          <input type="radio" name="filter" id="f-bbq" />
+          BBQ
+        </label>
 
-                <li class="card" data-category="bbq">
-                  <h3>Lantern Seekh Kebab</h3>
-                  <p>Four juicy beef kebabs with onion and mint chutney.</p>
-                  <p class="price">Rs 700</p>
-                </li>
+        <label>
+          <input type="radio" name="filter" id="f-desi" />
+          Desi Handi
+        </label>
 
-                <li class="card" data-category="bbq">
-                  <h3>Smoky Malai Boti</h3>
-                  <p>Soft chicken pieces in a creamy yoghurt marinade, slowly grilled.</p>
-                  <p class="price">Rs 750</p>
-                </li>
+        <label>
+          <input type="radio" name="filter" id="f-rice" />
+          Rice
+        </label>
 
-                <li class="card" data-category="desi">
-                  <h3>Amber Karahi</h3>
-                  <p>Chicken with tomato, ginger and green chilli.</p>
-                  <p class="price">Rs 1,200</p>
-                </li>
+        <label>
+          <input type="radio" name="filter" id="f-desserts" />
+          Desserts
+        </label>
 
-                <li class="card" data-category="desi">
-                  <h3>Courtyard Mutton Handi</h3>
-                  <p>Tender mutton slow cooked in a clay pot with yoghurt and whole spices.</p>
-                  <p class="price">Rs 1,900</p>
-                </li>
+        <label>
+          <input type="radio" name="filter" id="f-drinks" />
+          Drinks
+        </label>
+      </fieldset>
 
-                <li class="card" data-category="desi">
-                  <h3>Daal Makhni</h3>
-                  <p>Black lentils finished with butter.</p>
-                  <p class="price">Rs 380</p>
-                </li>
+      <ul class="cards">
+        <li class="card" data-category="bbq">
+          <h3>Amber Chicken Tikka</h3>
+          <p>Charcoal grilled with our house spice mix.</p>
+          <p class="price">Rs 480</p>
+        </li>
 
-                <li class="card" data-category="rice">
-                  <h3>Lantern Biryani</h3>
-                  <p>Layered rice and chicken, served with raita.</p>
-                  <p class="price">Rs 420</p>
-                </li>
+        <li class="card" data-category="bbq">
+          <h3>Lantern Seekh Kebab</h3>
+          <p>Four juicy beef kebabs with onion and mint chutney.</p>
+          <p class="price">Rs 700</p>
+        </li>
 
-                <li class="card" data-category="rice">
-                  <h3>Royal Broth Pulao</h3>
-                  <p>Fragrant rice cooked in a rich meat stock.</p>
-                  <p class="price">Rs 450</p>
-                </li>
+        <li class="card" data-category="bbq">
+          <h3>Smoky Malai Boti</h3>
+          <p>Soft chicken pieces in a creamy yoghurt marinade, slowly grilled.</p>
+          <p class="price">Rs 750</p>
+        </li>
 
-                <li class="card" data-category="rice">
-                  <h3>Vegetable Rice</h3>
-                  <p>Rice with peas, carrots and mild spices.</p>
-                  <p class="price">Rs 320</p>
-                </li>
+        <li class="card" data-category="desi">
+          <h3>Amber Karahi</h3>
+          <p>Chicken with tomato, ginger and green chilli.</p>
+          <p class="price">Rs 1,200</p>
+        </li>
 
-                <li class="card" data-category="desserts">
-                  <h3>Saffron Kheer</h3>
-                  <p>Creamy rice pudding with saffron and almonds.</p>
-                  <p class="price">Rs 250</p>
-                </li>
+        <li class="card" data-category="desi">
+          <h3>Courtyard Mutton Handi</h3>
+          <p>Tender mutton slow cooked in a clay pot with yoghurt and whole spices.</p>
+          <p class="price">Rs 1,900</p>
+        </li>
 
-                <li class="card" data-category="desserts">
-                  <h3>Gulab Jamun</h3>
-                  <p>Two warm jamuns in cardamom syrup.</p>
-                  <p class="price">Rs 220</p>
-                </li>
+        <li class="card" data-category="desi">
+          <h3>Daal Makhni</h3>
+          <p>Black lentils finished with butter.</p>
+          <p class="price">Rs 380</p>
+        </li>
 
-                <li class="card" data-category="desserts">
-                  <h3>Royal Gajar Halwa</h3>
-                  <p>Carrot halwa with khoya and nuts, served warm.</p>
-                  <p class="price">Rs 280</p>
-                </li>
+        <li class="card" data-category="rice">
+          <h3>Lantern Biryani</h3>
+          <p>Layered rice and chicken, served with raita.</p>
+          <p class="price">Rs 420</p>
+        </li>
 
-                <li class="card" data-category="drinks">
-                  <h3>Lassi</h3>
-                  <p>Sweet yoghurt drink.</p>
-                  <p class="price">Rs 250</p>
-                </li>
+        <li class="card" data-category="rice">
+          <h3>Royal Broth Pulao</h3>
+          <p>Fragrant rice cooked in a rich meat stock.</p>
+          <p class="price">Rs 450</p>
+        </li>
 
-                <li class="card" data-category="drinks">
-                  <h3>Mint Margarita</h3>
-                  <p>Fresh mint and lime with soda.</p>
-                  <p class="price">Rs 180</p>
-                </li>
+        <li class="card" data-category="rice">
+          <h3>Vegetable Rice</h3>
+          <p>Rice with peas, carrots and mild spices.</p>
+          <p class="price">Rs 320</p>
+        </li>
 
-                <li class="card" data-category="drinks">
-                  <h3>Rose Falooda</h3>
-                  <p>Rose milk with vermicelli, basil seeds and ice cream.</p>
-                  <p class="price">Rs 320</p>
-                </li>
-            </ul>
-        </section>
+        <li class="card" data-category="desserts">
+          <h3>Saffron Kheer</h3>
+          <p>Creamy rice pudding with saffron and almonds.</p>
+          <p class="price">Rs 250</p>
+        </li>
 
-        <section id="hours">
-            <h2>Opening Hours</h2>
-            <p>Come hungry. We are open every day of the week.</p>
+        <li class="card" data-category="desserts">
+          <h3>Gulab Jamun</h3>
+          <p>Two warm jamuns in cardamom syrup.</p>
+          <p class="price">Rs 220</p>
+        </li>
 
-            <ul>
-              <li>
-                <h3>Monday to Thursday</h3>
-                <p>12:00 pm to 11:00 pm</p>
-              </li>
+        <li class="card" data-category="desserts">
+          <h3>Royal Gajar Halwa</h3>
+          <p>Carrot halwa with khoya and nuts, served warm.</p>
+          <p class="price">Rs 280</p>
+        </li>
 
-              <li>
-                <h3>Friday to Sunday</h3>
-                <p>12:00 pm to 11:00 pm</p>
-              </li>
-            </ul>
-        </section>
-    </main>
+        <li class="card" data-category="drinks">
+          <h3>Lassi</h3>
+          <p>Sweet yoghurt drink.</p>
+          <p class="price">Rs 250</p>
+        </li>
 
-    <footer>
-        <p>&copy; 2026 Amber Lantern, a fictional restaurant.</p>
-    </footer>
+        <li class="card" data-category="drinks">
+          <h3>Mint Margarita</h3>
+          <p>Fresh mint and lime with soda.</p>
+          <p class="price">Rs 180</p>
+        </li>
 
-    <script>
-        const buttons = document.querySelectorAll('[data-filter]');
-        const cards = document.querySelectorAll('.card');
-        buttons.forEach(button => button.addEventListener('click', () => {
-            const filter = button.dataset.filter;
-            buttons.forEach(b => b.setAttribute('aria-pressed', b === button));
-            cards.forEach(card => card.hidden = filter !== 'all' && card.dataset.category !== filter);
-        }));
-    </script>
+        <li class="card" data-category="drinks">
+          <h3>Rose Falooda</h3>
+          <p>Rose milk with vermicelli, basil seeds and ice cream.</p>
+          <p class="price">Rs 320</p>
+        </li>
+      </ul>
+
+    </section>
+
+    <section id="hours" aria-labelledby="hours-title">
+      <article class="arch">
+        <h2 id="hours-title">Opening Hours</h2>
+        <p>The lantern is lit every day</p>
+        <p class="time">12 PM - 11 PM</p>
+
+        <ul class="days">
+          <li>
+            <abbr title="Monday">Mon</abbr>
+          </li>
+
+          <li>
+            <abbr title="Tuesday">Tue</abbr>
+          </li>
+
+          <li>
+            <abbr title="Wednesday">Wed</abbr>
+          </li>
+
+          <li>
+            <abbr title="Thursday">Thu</abbr>
+          </li>
+
+          <li>
+            <abbr title="Friday">Fri</abbr>
+          </li>
+
+          <li>
+            <abbr title="Saturday">Sat</abbr>
+          </li>
+
+          <li>
+            <abbr title="Sunday">Sun</abbr>
+          </li>
+        </ul>
+
+        <dl>
+          <dt>Lunch</dt>
+          <dd>12 PM - 4 PM</dd>
+
+          <dt>Dinner</dt>
+          <dd>7 PM - 11 PM</dd>
+        </dl>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <section>
+      <h2>Amber Lantern</h2>
+      <p>
+        Slow-cooked food, warm company and a table for the whole family.
+      </p>
+    </section>
+
+    <nav aria-label="Quick links">
+      <h2>Quick Links</h2>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#hours">Hours</a></li>
+        </ul>
+    </nav>
+
+    <section>
+      <h2>Contact</h2>
+      <address>
+        <p>12 Lantern Lane, Gujranwala</p>
+        <p>
+          <a href="tel:+920000000000">
+            +92&nbsp;000&nbsp;0000000
+          </a>
+        </p>
+
+        <p>
+          <a href="mailto:hello@amberlantern.example">
+            hello@amberlantern.example
+          </a>
+        </p>
+      </address>
+    </section>
+
+    <section>
+      <h2>Timings</h2>
+      <p>Monday to Sunday</p>
+      <p>12 PM - 11 PM</p>
+    </section>
+
+    <p class="legal">
+      &copy; 2027 Amber Lantern. A fictional restaurant with sample details.
+      <a href="#top">Back to top</a>
+    </p>
+  </footer>
 </body>
 </html>
